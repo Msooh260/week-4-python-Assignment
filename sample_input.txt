@@ -1,0 +1,4 @@
+This is a sample file.
+It has several lines.
+File handling is useful!
+Exception handling keeps programs robust.
